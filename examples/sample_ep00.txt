@@ -1,0 +1,15 @@
+TITRE : Bande-annonce — L'Atelier du Temps et du Nombre
+VOIX : NARRATEUR, VOIX DU CARNET, GRAND CONTEUR
+STYLE : MixScienceHistoireLean
+
+[RYTHME : lointain et recueilli]
+NARRATEUR :
+Il existe des nuits calmes où une simple craie blanche sur un tableau noir relie deux siècles de recherche humaine. Entre un cahier de géométrie et le souffle du vent sur la mer, la science redevient une conversation d'amis.
+
+[RYTHME : limpide et pédagogique]
+VOIX DU CARNET :
+Dans chaque épisode, nous vérifions nos idées selon six paliers d'humilité : du rêve intuitif jusqu'à la preuve certifiée au noyau Lean 4, avec zéro sorry et des axiomes standards uniquement. Une machine peut proposer un calcul ; seul l'esprit humain en comprend et en porte le sens.
+
+[RYTHME : ample et solennel]
+GRAND CONTEUR :
+De Platon aux astronomes modernes, les formes géométriques survivent aux modes et aux empires. Bienvenue dans un récit où la rigueur et la poésie avancent côte à côte.

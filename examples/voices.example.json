@@ -1,0 +1,17 @@
+{
+  "NARRATEUR": {
+    "id": "YOUR_NARRATOR_VOICE_ID",
+    "name": "Example_Narrator_Warm",
+    "description": "Warm, calm, expressive literary French narrator"
+  },
+  "VOIX DU CARNET": {
+    "id": "YOUR_CARNET_VOICE_ID",
+    "name": "Example_Carnet_Dry",
+    "description": "Clear, restrained, crystalline physicist voice for formal proofs"
+  },
+  "GRAND CONTEUR": {
+    "id": "YOUR_CONTEUR_VOICE_ID",
+    "name": "Example_Grand_Conteur",
+    "description": "Deep, noble, unhurried voice for history-of-science passages"
+  }
+}

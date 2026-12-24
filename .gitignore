@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.pytest_cache/
+
+# Audio & studio artifacts (keep repository lightweight)
+*.mp3
+*.wav
+*.flac
+*.m4a
+cache_tts*/
+masters_*/
+music_*/
+_tmp*/
+book_*/
+
+# Secrets & local configuration
+.env
+.env.*
+token*.json
+client_secret*.json
+credentials*.json
+voices*.json
+!examples/voices.example.json
+
+# OS
+.DS_Store
